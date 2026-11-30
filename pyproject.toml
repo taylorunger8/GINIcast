@@ -16,6 +16,7 @@ dependencies = [
     "tqdm",
     "tenacity",
     "pyarrow",
+    "tabulate",  # pandas needs it for the audit's Markdown report
 ]
 
 [project.scripts]
